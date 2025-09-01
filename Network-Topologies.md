@@ -1,1 +1,1 @@
-Local area networks are defined in terms of the [protocol] and the [topology] used for accessing the network.
+Local area networks are defined in terms of the [[protocol]] and the [[topology]] used for accessing the network.
