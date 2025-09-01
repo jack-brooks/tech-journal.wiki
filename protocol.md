@@ -1,0 +1,1 @@
+Set of rules established for users to exchange information.
