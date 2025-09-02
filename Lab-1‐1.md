@@ -1,6 +1,7 @@
 In class, we took down our firewalls and used commands in our windows command prompt.
 
 Commands used:
+
 ipconfig: gave info on our DNS suffix, IPv4 Address, subnet mask, and default gateway.
 
 ipconfig /all: gives additional info on our IP configuration and ethernet.
