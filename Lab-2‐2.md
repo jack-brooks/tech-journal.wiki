@@ -1,0 +1,1 @@
+We pinged the default gateway and recorded IP and MAC addresses. I had trouble finding the packets in wireshark but I applied the ICMP filter which gave me the packets and nothing else. Super helpful. Then I pinged the timeslive website and compared the MAC addresses.
