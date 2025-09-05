@@ -1,0 +1,3 @@
+We made a virtual network using cisco packet tracer. 
+They had us create 2 switches and 6 PCs. The PCs were connected to the switches using copper straight-through and the 2 switches were connected to each other with copper cross-over. 
+We used the ping command but I accidentally gave the 2 PCs I wanted to send a ping through the same IP address but that was an easy fix. I just went back to PC0's config window and changed a 2 to a 1.
