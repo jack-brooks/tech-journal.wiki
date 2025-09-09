@@ -1,5 +1,6 @@
 Summary:
 I used wireshark to see the ARP requests for the MAC address for my default gateway and tried to do the same with Google's DNS server but I was unable to get the MAC address.
+
 Commands:
 "arp -d" clears the ARP cache
 
