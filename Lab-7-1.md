@@ -2,6 +2,7 @@
 
 
 Useful Info:
+
 To save info to start up, in CLI for the router type "end"->enter->enter->"copy run start"->enter->enter
 
 Subnet masks:
