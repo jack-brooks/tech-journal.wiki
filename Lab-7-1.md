@@ -20,4 +20,5 @@ Subnet masks:
 - /31 255.255.255.254
 - /32 255.255.255.255
 
-The problem with router to router pings not working was that I had to make static routes
+The problem with router-to-router pings not working was that I had to make static routes
+format: ip route [other routers network] [subnet mask] [other routers ip]
