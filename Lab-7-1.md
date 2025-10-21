@@ -23,3 +23,5 @@ Subnet masks:
 The problem with router-to-router pings not working was that I had to make static routes
 
 format: ip route [other routers network] [subnet mask] [other routers ip]
+
+"if i get a ping going to [other routers network] send it to [other routers ip]
