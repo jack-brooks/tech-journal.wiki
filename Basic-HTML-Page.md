@@ -4,16 +4,16 @@ Go to /var/www/html as root -> command: cd /var/www/html
 'i' to enter insert mode
 
 HTML structure:
-"<html>
-<head>
-<title>
+< html >
+< head >
+< title >
 MY TITLE
-</title>
-</head>
-<body>
+< /title >
+< /head >
+< body >
 MY BODY
-</body>
-<html>"
+< /body >
+< html >
 
 ':wq' to save (w) and quit (q)
 
