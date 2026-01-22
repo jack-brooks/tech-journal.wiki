@@ -4,7 +4,7 @@ Go to /var/www/html as root -> command: cd /var/www/html
 'i' to enter insert mode
 
 HTML structure:
-<html>
+"<html>
 <head>
 <title>
 MY TITLE
@@ -13,7 +13,7 @@ MY TITLE
 <body>
 MY BODY
 </body>
-<html>
+<html>"
 
 ':wq' to save (w) and quit (q)
 
