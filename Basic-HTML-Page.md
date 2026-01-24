@@ -2,6 +2,7 @@ Go to /var/www/html as root -> command: cd /var/www/html
 
 'vi index.html' to create html page
 'i' to enter insert mode
+esc to exit insert mode
 
 HTML structure:
 < html >
