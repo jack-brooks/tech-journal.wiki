@@ -19,11 +19,9 @@ vi index.html
 cd to each directory and type "vi index.html"
 in each roughly follow this structure:
 
-- <html>
-
-- <head>
-
-- <title>
+< html >
+< head >
+< title >
 
 TITLE
 
