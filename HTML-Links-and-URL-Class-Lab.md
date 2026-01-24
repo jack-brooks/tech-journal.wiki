@@ -1,11 +1,18 @@
 Creating the directories:
 sudo mkdir ...
+
 ' about
+
 ' locations
+
 ' specials
+
 ' locations/Montreal
+
 ' locations/Detroit
+
 ' locations/Berlin
+
 ' locations/Burlington
 
 ls to check directories are there
