@@ -20,29 +20,32 @@ cd to each directory and type "vi index.html"
 in each roughly follow this structure:
 
 < html >
+
 < head >
+
 < title >
 
 TITLE
 
-</title>
+< /title >
 
-</head>
+< /head >
 
-<body>
+< body >
 
-<h1>optional header</h1>
+< h1 >optional header< /h1 >
 
 BODY
 
 Links:
 
-<a href="/something or other/index.html">PAGE</a><br>
+< a href="/something or other/index.html">PAGE< /a >< br >
 
 (add more links if needed)
 
-<a href="http://YOUR_IP">Home Page</a><br>
+< a href="http://YOUR_IP">Home Page< /a >< br >
 
-</body>
-</html>
+< /body>
+
+< /html>
 
