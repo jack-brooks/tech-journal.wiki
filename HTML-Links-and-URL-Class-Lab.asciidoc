@@ -14,6 +14,7 @@ ls locations to check locations
 creating index.html files:
 cd /var/www/html/about
 vi index.html
+
 --- repeat for each directory ---
 
 cd to each directory and type "vi index.html"
