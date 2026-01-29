@@ -1,0 +1,1 @@
+install command: sudo dnf install [what you need to install]
