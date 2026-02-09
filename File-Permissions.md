@@ -1,6 +1,6 @@
 We made users and messed with their permissions in linux.
 
-> is the redirect symbol, used in echo
+">" is the redirect symbol, used in echo
 
 >> is the override symbol, eg write over
 
