@@ -75,8 +75,8 @@ Part 4 -> DHCP
 * cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf/dhcpd.conf.bak
 * vi /etc/dhcp/dhcpd.conf
 * enter:
-<img width="495" height="120" alt="image" src="https://github.com/user-attachments/assets/adb1d096-719d-4cf8-912e-5800ba6f558c" />
-
+<img width="582" height="234" alt="image" src="https://github.com/user-attachments/assets/6e37f06c-75cc-4ace-bcce-372df261ca46" />
+* :wq to save and exit
 
 Part 5 -> AD DS and Group Policy
 - 
