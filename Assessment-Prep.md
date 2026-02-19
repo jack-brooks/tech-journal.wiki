@@ -18,6 +18,7 @@ WKS01:
 * Go to 10.0.5.2 in google to configure fw01 gui
 * System Wizard: HOSTNAME-> fw1-jack, DOMAIN -> jack.local, DNS -> 8.8.8.8, RFC1918 -> uncheck "block private networks..."
 * Test both fw01 and wks01 connection
+
 Part 2 -> DNS + ADDS Role
 - 
 * Start ad01, product key -> do later
@@ -47,6 +48,7 @@ WKS01:
 * Control Panel > System and Security > System > Change domain to jack
 * go back to ad01 Active Computers and check for wks01
 * login on wks01 as jack.brooks@jack
+
 Part 3 -> Linux
 - 
 * 
