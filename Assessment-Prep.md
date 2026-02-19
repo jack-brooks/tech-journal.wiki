@@ -19,6 +19,7 @@ FW01:
 
 WKS01:
 * File Explorer > Right Click This PC > Properties > Change Settings > Change > wks01-jack
+
 * Creating a Local Admin: 
 
 Part 2 -> DNS + ADDS Role
