@@ -1,5 +1,7 @@
 Assessment Prep:
 
+Password for EVERYTHING: FuckingPassword8!
+
 Part 1 -> Environment set up
 - 
 FW01:
@@ -20,11 +22,45 @@ FW01:
 WKS01:
 * File Explorer > Right Click This PC > Properties > Change Settings > Change > wks01-jack
 
-* Creating a Local Admin: 
+* Creating a Local Admin: lusrmgr.msc > new local user > jack.brooks-loc > Administrators Group
+
+* Go to 10.0.5.2 in google to configure fw01 gui
+
+* System Wizard: HOSTNAME-> fw1-jack, DOMAIN -> jack.local, DNS -> 8.8.8.8, RFC1918 -> uncheck "block private networks..."
+
+* Test both fw01 and wks01 connection
 
 Part 2 -> DNS + ADDS Role
 - 
-*
+* Start ad01, product key -> do later
+
+* In Server Manager...
+
+* IP: 10.0.5.5
+
+* Mask: 255.255.255.0
+
+* Gateway: 10.0.5.2
+
+* DNS: 10.0.5.2
+
+* If pop-up, select yes
+
+* Computer name: ad01-jack
+
+* Manage > Add roles... > ADDS > Add Features > restart destination server
+
+* Promote that server to domain controller
+
+* create new forest and name it jack.local
+
+* Enter DSRM password
+
+* Wait for Reboot...
+
+DNS RECORDS:
+
+* 
 
 Part 3 -> Linux
 - 
