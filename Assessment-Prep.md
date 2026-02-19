@@ -2,6 +2,8 @@ Assessment Prep:
 
 Part 1 -> Environment set up
 - 
+- FW01:
+- Set up Network Devices, LAN for everything except fw01 which is both. Make net0 WAN.
 - 
 
 Part 2 -> DNS + ADDS Role
