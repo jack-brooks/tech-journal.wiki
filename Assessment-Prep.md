@@ -60,11 +60,35 @@ Part 2 -> DNS + ADDS Role
 
 DNS RECORDS:
 
-* 
+* DNS > DNS Manager > Forward Lookup Zone > jack.local > New Host
+
+* fw01-jack, check create associated PTR
+
+* Reverse Lookup Zone > New Zone... > 10.0.5.X
+
+* Create new zones by going back to uncheck and recheck update associated PTR
+
+CREATE USERS:
+
+* AD DS > Active Directory Users... > Users > New > User > jack.brooks-adm > add to group > Domain Admins
+
+* Redo last step but without the group and -adm
+
+WKS01:
+
+* Set wks01 DNS to 10.0.5.5
+
+*in powershell, nslookup 10.0.5.2, test pings
+
+* Control Panel > System and Security > System > Change domain to jack
+
+* go back to ad01 Active Computers and check for wks01
+
+* login on wks01 as jack.brooks@jack
 
 Part 3 -> Linux
 - 
-*
+* 
 
 Part 4 -> DHCP
 - 
