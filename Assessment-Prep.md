@@ -75,7 +75,7 @@ Part 4 -> DHCP
 * cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf/dhcpd.conf.bak
 * vi /etc/dhcp/dhcpd.conf
 * enter:
-<img width="582" height="234" alt="image" src="https://github.com/user-attachments/assets/6e37f06c-75cc-4ace-bcce-372df261ca46" />
+<img width="922" height="551" alt="image" src="https://github.com/user-attachments/assets/9ce4635e-7b9f-4e97-9628-1c3b2571de0c" />
 
 * :wq to save and exit
 * systemctl start dhcpd
@@ -90,4 +90,13 @@ Part 4 -> DHCP
 
 Part 5 -> AD DS and Group Policy
 - 
-*
+* on ad01...
+* Server Manager > Tools > Active Directory Users... > jack.local > New > Organizational Unit > SYS255 > add Accounts, Computers, and Groups
+* Accounts > create users alice, bob, and charlie
+* Drag WKS01 from Computers into SYS255 Computers
+* Groups > add custom-desktop (Global, Security) > add alice and bob
+* Tools > Group Policy Management > SYS255 > Create GPO... > sys255-desktop > edit > remove authenticated users from filter > add custom-desktop > add Domain Computers 
+* Delegation > Advanced > uncheck Apply Group Policy > deny
+* sys255-desktop > edit > user config > administrative temp > desktop > remove recycle bin > enable
+* Group Policy Management > SYS255 > Computers > new GPO DisableLastLogin > apply to Domain Computers, remove Authenticated Users
+* Policies > Windows Settings > Security Settings > Local Policies > Security Options don't display last signed-in > enabled
