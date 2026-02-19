@@ -76,7 +76,17 @@ Part 4 -> DHCP
 * vi /etc/dhcp/dhcpd.conf
 * enter:
 <img width="582" height="234" alt="image" src="https://github.com/user-attachments/assets/6e37f06c-75cc-4ace-bcce-372df261ca46" />
+
 * :wq to save and exit
+* systemctl start dhcpd
+* systemctl status dhcpd
+* systemctl enable dhcpd
+* firewall-cmd --add-service=dhcpd --permanent
+* firewall-cmd reload
+* firewall-cmd --list-all
+* on wks01...
+* go to IPv4 properties and change it to use dynamic rather than static
+* POWERSHELL: ipconfig /release > ipconfig /renew > ipconfig /all
 
 Part 5 -> AD DS and Group Policy
 - 
