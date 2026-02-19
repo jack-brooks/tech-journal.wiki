@@ -19,7 +19,7 @@ WKS01:
 * System Wizard: HOSTNAME-> fw1-jack, DOMAIN -> jack.local, DNS -> 8.8.8.8, RFC1918 -> uncheck "block private networks..."
 * Test both fw01 and wks01 connection
 Part 2 -> DNS + ADDS Role
--
+- 
 * Start ad01, product key -> do later
 * In Server Manager...
 * IP: 10.0.5.5
