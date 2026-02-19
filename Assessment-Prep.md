@@ -2,6 +2,8 @@ Assessment Prep:
 
 Password for EVERYTHING: FuckingPassword8!
 
+Open default passwords
+
 Part 1 -> Environment set up
 - 
 FW01:
@@ -51,11 +53,30 @@ WKS01:
 
 Part 3 -> Linux
 - 
-* 
+* in dhcp...
+* nmtui > edit connection > select ethernet > change IPv4 connection to manual and enter the correct info, including DNS and domain name > set hostname
+* IP: 10.0.5.3/24
+* Gateway: 10.0.5.2
+* DNS: 10.0.5.5
+* Search Domain: jack.local
+* Hostname: dhcp01-jack
+* sudo useradd -m jack && sudo passwd jack > sudo usermod -aG wheel jack
+* go ad01 and add A and PTR for dhcp01 in DNS Manager
+* download PuTTY for ssh adn login as dhcp01-jack
+* cd /home > mkdir sys255 > sudo yum install -y tree 
 
 Part 4 -> DHCP
 - 
-*
+* in ad01...
+* Server Manager > IE Enhanced... > Admins: OFF 
+* on PuTTY open dhcp01-jack
+* sudo dnf install -y dhcp-server
+* sudo -i
+* cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf/dhcpd.conf.bak
+* vi /etc/dhcp/dhcpd.conf
+* enter:
+<img width="495" height="120" alt="image" src="https://github.com/user-attachments/assets/adb1d096-719d-4cf8-912e-5800ba6f558c" />
+
 
 Part 5 -> AD DS and Group Policy
 - 
