@@ -1,0 +1,1 @@
+in CLI type "enable" then "config t" to get to Router#(config)
