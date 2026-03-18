@@ -20,3 +20,7 @@ Commands used to set up a DHCP on a Windows CLI machine using powershell:<br>
 ***
 
 ### Verification Steps:
+**Always double check!**
+- Get-Service dhcpserver >> is/is not running
+- Get-DhcpServerInDC >> check for server IP (10.0.5.6)
+- Get-DhcpServerv4Scope >> shows DHCP scope
