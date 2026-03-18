@@ -14,5 +14,5 @@ Commands used to set up a DHCP on a Windows CLI machine using powershell:<br>
 5. Set-DhcpServerv4OptionValue -ScopeId 10.10.10.0 -OptionId 6 -Value 10.10.10.1
 - Sets DNS 
 
-*10.0.5.33 should be DHCP and 10.0.5.6 should be DNS 
+**10.0.5.33 should be DHCP and 10.0.5.6 should be DNS**
 
