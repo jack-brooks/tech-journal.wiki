@@ -16,6 +16,7 @@ Commands used to set up a DHCP on a Windows CLI machine using powershell:<br>
 
 **10.0.5.0 should be netID, 10.0.5.2 should be default gateway, and 10.0.5.6 should be DNS**
 
---
 
-<h1> Verification steps <\h1>
+***
+
+### Verification Steps:
