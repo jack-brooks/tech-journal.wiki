@@ -27,4 +27,7 @@ Sequence printing:<br>
 <img width="985" height="45" alt="image" src="https://github.com/user-attachments/assets/30540a6b-1602-49a4-a91e-852968a12c7f" />
 <br>Output:<br>
 <img width="947" height="470" alt="image" src="https://github.com/user-attachments/assets/162813e0-34d9-4b2b-82a2-be84a13a9257" />
-
+<br><br>FastScan<br>
+<img width="322" height="114" alt="image" src="https://github.com/user-attachments/assets/c7c79fd8-ddaa-4b2c-89ff-2a639e07cd23" />
+<br>Output<br>
+<img width="572" height="364" alt="image" src="https://github.com/user-attachments/assets/ec883f31-b68b-4afc-84c7-58f3b9bc2f8a" />
