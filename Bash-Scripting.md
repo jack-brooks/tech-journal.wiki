@@ -20,5 +20,6 @@ Sequence printing:<br>
 <br><br>Output<br>
 <img width="630" height="488" alt="image" src="https://github.com/user-attachments/assets/ea68825b-037b-46fb-941c-8640eadf1879" />
 <br><br>nslookup:<br>
-
+<img width="436" height="39" alt="image" src="https://github.com/user-attachments/assets/5de3b038-6437-44a3-a5cf-19c8130dd609" />
 <br>Output:<br>
+<img width="457" height="152" alt="image" src="https://github.com/user-attachments/assets/b48ee134-2c1e-4ec7-ac36-55356db2da5f" />
