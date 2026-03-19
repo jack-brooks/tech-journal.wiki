@@ -23,3 +23,8 @@ Sequence printing:<br>
 <img width="436" height="39" alt="image" src="https://github.com/user-attachments/assets/5de3b038-6437-44a3-a5cf-19c8130dd609" />
 <br>Output:<br>
 <img width="457" height="152" alt="image" src="https://github.com/user-attachments/assets/b48ee134-2c1e-4ec7-ac36-55356db2da5f" />
+<br><br> Parameters introduction:<br>
+<img width="985" height="45" alt="image" src="https://github.com/user-attachments/assets/30540a6b-1602-49a4-a91e-852968a12c7f" />
+<br>Output:<br>
+<img width="947" height="470" alt="image" src="https://github.com/user-attachments/assets/162813e0-34d9-4b2b-82a2-be84a13a9257" />
+
