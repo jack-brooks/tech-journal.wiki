@@ -1,1 +1,1 @@
-Setting up something similar to what I did in (https://github.com/jack-brooks/tech-journal/wiki/Lab-02---DNS---ADDS).
+Setting up something similar to what I did in https://github.com/jack-brooks/tech-journal/wiki/Lab-02---DNS---ADDS
