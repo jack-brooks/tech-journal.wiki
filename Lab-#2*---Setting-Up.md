@@ -5,4 +5,19 @@ Setting up something similar to what I did in [Lab-02 DNS+ADDS](https://github.c
 ***
 1. Change Computer Name: Local Server > Computer Name > Change... > Change it to something simple, for this lab I chose SP26-BROOKS-SRV > Restart Computer to confirm<br><br>
 2. Add ADDS: Manage > Add Roles And Features > Active Directory Domain Service > continue to Install > Notifications (the flag) > Promote to domain controller > Add a new forest (I name mine jack.local) > confirm NetBIOS name > continue to Install<br><br>
-3. Creating a Domain Admin Account: Tools > Active Directory Users and Computers > jack.local > Users > Add > User > I made my logon name "jack.adm" > Password Never Expires > when created... > properties > Member Of > Domain Admins
+3. Creating a Domain Admin Account: Tools > Active Directory Users and Computers > jack.local > Users > Add > User > I made my logon name "jack.adm" > Password Never Expires > when created... > properties > Member Of > Domain Admins<br><br>
+
+### Joining the Domain
+***
+I'm making a whole section for this because I spent 2 hours trying to fix an issue.<br>
+1. FIRST OFF! Change the IPs, I picked 10.0.5.1 for my server and 10.0.5.2 for my workstation.<br>
+2. Double check there is an A record, if not, create one and use your servers IP
+3. Make the workstation DNS your server's IP
+4. You can test connectivity by pinging the Ip or by computer name
+5. When joining the domain use the Domain Admin credentials we created earlier
+
+Some commands I used to "diagnose" the problem:<br>
+- dcdiag /test:services
+- dcdiag /fix
+- ipconfig /flushdns
+- ipconfig /registerdns
