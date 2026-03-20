@@ -1,0 +1,1 @@
+Setting up something similar to what I did in [[Lab 02 DNS ADDS]].
