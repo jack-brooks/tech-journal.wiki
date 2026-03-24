@@ -12,7 +12,7 @@ MAC Address: 5475:D0BD:90C0<br>
 IPv6 Address: FE80::5**6**75:D0**FF:FE**BD:90C0<br>
 ***
 ### Local addressing:
-Network I am working with:
+Network I am working with:<br>
 <img width="650" height="352" alt="image" src="https://github.com/user-attachments/assets/007c1e1e-5b06-4cc3-8be0-35b29353c261" /><br>
 In the 1941 Router...<br>
 enable -> conf t -> ipv6 unicast routing -> int g0/0 -> ipv6 address FE80::1 link-local -> no shut<br>
