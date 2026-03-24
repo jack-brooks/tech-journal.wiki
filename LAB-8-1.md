@@ -28,3 +28,7 @@ Gig0/1 -> 2001:DB8:AAAA:B::1/64<br>
 
 enable -> conf t -> int g0/0 -> ipv6 address 2001:DB8:AAAA:A::1/64 -> no shut<br>
 int g0/1 -> ipv6 address 2001:DB8:AAAA:B::1/64 -> no shut<br>
+**In each PC...**<br>
+Desktop -> IP Configuration -> IPv6 Configuration -> Switch to Automatic<br>
+Example of Automatic Switch on the 20001:DB8:AAAA:A::1/64 network:<br>
+<img width="435" height="78" alt="{B43AE233-4DFE-4D9A-8880-C1D4666115BA}" src="https://github.com/user-attachments/assets/674e1d91-d122-4c10-817c-a9c48ae484a4" />
