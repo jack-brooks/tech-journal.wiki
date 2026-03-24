@@ -22,3 +22,4 @@ Without the "ipv6 unicast routing command. it would not work because ipv6 is off
 
 **THESE CONNECTIONS DO NOT ALLOW PC1 TO PING PC0**<br>
 ***
+### Global unicast
