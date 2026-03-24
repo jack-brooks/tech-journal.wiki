@@ -9,4 +9,4 @@ _How did we get here?_<br>
 
 Another Example:
 MAC Address: 5475:D0BD:90C0<br>
-IPv6 Address: FE80::5**6**75:D0**FF:FEBD**:90C0
+IPv6 Address: FE80::5**6**75:D0**FF:FE**BD:90C0
