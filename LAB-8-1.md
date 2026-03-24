@@ -22,4 +22,9 @@ Without the "ipv6 unicast routing command. it would not work because ipv6 is off
 
 **THESE CONNECTIONS DO NOT ALLOW PC1 TO PING PC0**<br>
 ***
-### Global unicast
+### Global Unicast
+Gig0/0 -> 2001:DB8:AAAA:A::1/64<br>
+Gig0/1 -> 2001:DB8:AAAA:B::1/64<br>
+
+enable -> conf t -> int g0/0 -> ipv6 address 2001:DB8:AAAA:A::1/64 -> no shut<br>
+int g0/1 -> ipv6 address 2001:DB8:AAAA:B::1/64 -> no shut<br>
