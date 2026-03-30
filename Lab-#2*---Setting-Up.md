@@ -22,3 +22,10 @@ Some commands I used to "diagnose" the problem:<br>
 - ipconfig /flushdns
 - ipconfig /registerdns
 
+### Joining the Domain: Rocky Linux
+***
+I'm having a different issues where nothing can connect to the internet because AD DS and DNS are offline and waiting for each other to start.<br>
+My troubleshooting steps:<br>
+1. In powershell: Get-Service adws, kdc, netlogon, dns | Select Name, Status<br>
+- all were running so those were not the problem
+2. 
