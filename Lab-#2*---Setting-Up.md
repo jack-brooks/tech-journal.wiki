@@ -21,3 +21,4 @@ Some commands I used to "diagnose" the problem:<br>
 - dcdiag /fix
 - ipconfig /flushdns
 - ipconfig /registerdns
+
