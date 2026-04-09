@@ -28,4 +28,4 @@ Add-ADGroupMember -Identity "LabGroup" -Members "jbrooks"<br>
 ^ guess<br><br>
 ***
 PSSession Firewall Trouble:<br>
-On the computer you're trying to enter a session with execute Enable-PSRemoting -Force
+On the computer you're trying to enter a session with execute **Enable-PSRemoting -Force**
