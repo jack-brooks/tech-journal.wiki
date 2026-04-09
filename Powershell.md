@@ -1,10 +1,10 @@
-###Powershell Scripting
+## Powershell Scripting
 
 Get-ADComputer shows all computers on the AD<br>
 You can PSSession (which is like ssh) by using Enter-PSSession -Computername COMP01-JACK<br>
 ***
-### Parameter Work
-# Script For resolving IPs from text file<br>
+## Parameter Work
+### Script For resolving IPs from text file<br>
 in this case "servers.txt" just had a list of website names<br>
 param(<br>
 [string] $type, [string] $servers<br>
