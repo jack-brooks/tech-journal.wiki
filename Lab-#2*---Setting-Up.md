@@ -28,4 +28,5 @@ I'm having a different issues where nothing can connect to the internet because 
 My troubleshooting steps:<br>
 1. In powershell: Get-Service adws, kdc, netlogon, dns | Select Name, Status<br>
 - all were running so those were not the problem<br>
+
 **IT WAS ACTUALLY A BACKEND PROBLEM AND I SPENT DAYS TRYING TO FIX SOMETHING I COULD NOT FIX!!**
