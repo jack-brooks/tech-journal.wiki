@@ -4,4 +4,4 @@
 - **dnf install php php-cli php-gd php-curl php-zip php-mbstring** -> installs typical php modules
 ***
 ## Building a PHP Shell:
-<?php and ?> are the opening/closing tags<br> 
+< ?php and ? > are the opening/closing tags<br> 
