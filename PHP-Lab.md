@@ -16,4 +16,8 @@ Another command as an example:<br>
 If you wanted to use a command with a space in it, such as cat, you would need to type is as cat%20FILE-PATH:
 <img width="585" height="427" alt="{2831B09C-CC0C-4D04-BB3A-1D0652E7C92E}" src="https://github.com/user-attachments/assets/6502df83-be1e-4ea0-be29-9b3d1c9fd905" /><br>
 ***
+## Securing a PHP Shell:
+Replace common words like system and exec with variables such as _, __, or ___, and so on. This makes it much harder for scanners to find vulnerabilities.<br>
+Writing code that only uses the GET method to execute a command will look something like:<br>
+<img width="293" height="18" alt="{7C10342E-4120-4A3D-86BB-DBA9A30D9C70}" src="https://github.com/user-attachments/assets/d18ce518-cfb0-42ac-9461-55ab9def395b" /><br>
 
