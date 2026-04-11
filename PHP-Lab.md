@@ -23,7 +23,7 @@ Writing code that only uses the GET method to execute a command will look someth
 To use this format, this is what the execution would look like:
 <img width="559" height="94" alt="{D5F477A4-008E-4821-B60F-C3CEAEB857CE}" src="https://github.com/user-attachments/assets/86c2cefe-f335-4345-95b7-1dddf380e50f" /><br>
 ***
-** TROUBLESHOOTING:
+## TROUBLESHOOTING:
 1. I could not access /etc/passwd because Mod_Security would block it. I disabled Mod_Security by editting /etc/httpd/conf.d/mod_security.conf and changing SecRuleEngine **On** to SecRuleEngine **Off**.<br>
 2. I also learned that SecRuleEngine does not block the ? wildcard so /etc/p?sswd did work!
 
