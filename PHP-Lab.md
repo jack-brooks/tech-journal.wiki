@@ -13,4 +13,4 @@ The browser will write "apache":<br>
 <img width="550" height="107" alt="{E12C3EF6-D4D3-4125-8392-3418F1305ED3}" src="https://github.com/user-attachments/assets/0739f81d-da9d-43c5-a7b2-b3d926ffd099" /><br>
 Another command as an example:<br>
 <img width="501" height="97" alt="{80DE7D07-969D-4F87-886C-9FC28A27DD1B}" src="https://github.com/user-attachments/assets/1120a703-cffa-490b-b277-22ea51884c00" /><br>
-If you wanted to use a command with a space in it, such as cat, you would need to type is as cat%20...:
+If you wanted to use a command with a space in it, such as cat, you would need to type is as cat%20FILE-PATH:
