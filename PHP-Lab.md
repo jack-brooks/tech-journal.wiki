@@ -19,5 +19,6 @@ If you wanted to use a command with a space in it, such as cat, you would need t
 ## Securing a PHP Shell:
 Replace common words like system and exec with variables such as _, __, or ___, and so on. This makes it much harder for scanners to find vulnerabilities.<br>
 Writing code that only uses the GET method to execute a command will look something like:<br>
-<img width="293" height="18" alt="{7C10342E-4120-4A3D-86BB-DBA9A30D9C70}" src="https://github.com/user-attachments/assets/d18ce518-cfb0-42ac-9461-55ab9def395b" /><br>
-
+<img width="294" height="18" alt="{E907EDE8-DC17-4125-8A6E-16C088178174}" src="https://github.com/user-attachments/assets/66997d5a-4b33-487e-b726-76e63a130797" /><br>
+To use this format, this is what the execution would look like:
+<img width="559" height="94" alt="{D5F477A4-008E-4821-B60F-C3CEAEB857CE}" src="https://github.com/user-attachments/assets/86c2cefe-f335-4345-95b7-1dddf380e50f" /><br>
