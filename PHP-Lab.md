@@ -3,3 +3,5 @@
 - **dnf module enable php:8.2** -> enable a version<br>
 - **dnf install php php-cli php-gd php-curl php-zip php-mbstring** -> installs typical php modules
 ***
+## Building a PHP Shell:
+<?php and ?> are the opening/closing tags<br> 
