@@ -7,4 +7,7 @@ Navigate to localhost/CertSrv<br>
 _If you can't access /CertSrv..._<br>
 I ran into the issue where it required SSL but when I tried https, localhost refused to connect.<br>
 To Fix: go to Server Manager -> IIS -> IIS Manager -> Sites -> Default Web Site -> CertServ -> SSL Settings -> Uncheck "Require SSL"<br>
+<img width="1343" height="762" alt="image" src="https://github.com/user-attachments/assets/40400c32-7f6b-44b5-8086-034b02c84a84" /><br>
 
+Once you've reached /CertSrv go to your rocky machine, or SSH into it.<br>
+Install Apache or Nginx, I used Apache.<br>
