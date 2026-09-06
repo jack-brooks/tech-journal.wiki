@@ -6,7 +6,7 @@
 
 Questions to Answer:<br>
 **What hash algorithm does WinPEAS use for verification? What is the file hash?**<br>
-
+Algorithm: SHA256<br>
 File hash: 20122bf2bb2ec53bf6d5b83d55bc8aad23eeda3c78c8223be3805566aea5cb42
 **What does the RED/YELLOW/GREEN color coding indicate?**<br>
 **How long did the full scan take? What factors affect scan duration?**<br>
