@@ -4,7 +4,7 @@
 **Output file saved as winpeas_output_[yourname].txt**<br>
 **Document the command(s) used to run WinPEAS in your Tech Journal**<br>
 
-Questions to Answer:
+Questions to Answer:<br>
 **What hash algorithm does WinPEAS use for verification? What is the file hash?**<br>
 
 File hash: 20122bf2bb2ec53bf6d5b83d55bc8aad23eeda3c78c8223be3805566aea5cb42
