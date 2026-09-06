@@ -1,6 +1,6 @@
 ## Task 1
 
-File has: 
+File hash: 20122bf2bb2ec53bf6d5b83d55bc8aad23eeda3c78c8223be3805566aea5cb42
 
 **Walkthrough:**<br>
 General info:<br>
