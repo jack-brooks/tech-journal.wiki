@@ -30,7 +30,7 @@ ON WIN:
 * GREEN: Protection is enabled
 
 **How long did the full scan take? What factors affect scan duration?**<br>
-About 2 minutes, it would be affected by amount of files and permissions.<br>
+A while, it would be affected by hardware and the scope of the scan.<br>
 
 **Notes:**<br>
 General info:<br>
