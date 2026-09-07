@@ -94,3 +94,5 @@ ls -l course/fall > fallcourses.txt 2 > &1<br>
       * Extracting delimited column/fields: `cut -d, -f2 data.csv`
       * Extracting based on character position: `cut -c1-5 data.txt`
       * Extracting byte position `cut -b 1-5 file.txt`
+      * When cutting, use "-f 1-5" for 1 through 5 and "-f 1,5" for 1 and 5
+      * If a delimiter is not specified, cut will use TAB as the default delimiter
