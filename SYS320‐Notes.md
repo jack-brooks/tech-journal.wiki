@@ -29,11 +29,11 @@ You need admin permissions to change the permissions of a file.<br>
 # Lecture 2
 ## Data Streams
 ### Data Streams Associated with a Command
-* Standard input (stdin, value of 0)
+* Standard input (stdin)
    - where command gets its input
-* Standard output (stdout, value of 1)
+* Standard output (stdout)
    - results from running a command
-* Standard error (stderr, value of 2)
+* Standard error (stderr)
    - diagnostic messages 
 
 ### Demonstrating the 3 streams
@@ -57,3 +57,11 @@ The output of ls, which normally goes to the terminal (stdout), is captured and 
 * Standard errors normally go to the terminal. Errors can be redirected to a file
    - Command 2 > errors.txt
 
+Each has their own numerical file descriptor:<br>
+stin = 0<br>
+stdout = 1<br>
+stderr = 2<br>
+
+Redirecting stderr and stdout to same file
+**COMMAND + REDIRECT OPERATOR + TARGET FILE + STDERR FILE DESCRIPTOR + REDIRECT OPERATOR + STDOUT FILE DESCRIPTOR**<br>
+ls -l course/fall > fallcourses.txt 2 > &1
