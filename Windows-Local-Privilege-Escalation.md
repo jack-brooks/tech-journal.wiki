@@ -96,12 +96,12 @@ You should see something like this:<br>
 
 ***
 
-### Exploit 1 - Weak Registry Permissions
+### Exploit 1 - Unattend.xml
 
 ***
 
-### Exploit 2 - Weak Service Permissions
+### Exploit 2 - AlwaysInstallElevated
 
 ***
 
-### Exploit 3 - Missing Service Binary
+### Exploit 3 - Startup Folder
