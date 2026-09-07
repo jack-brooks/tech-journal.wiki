@@ -27,17 +27,33 @@ chmod 754 file.txt<br>
 You need admin permissions to change the permissions of a file.<br>
 
 # Lecture 2
+## Data Streams
 ### Data Streams Associated with a Command
-* standard input (stdin)
+* Standard input (stdin, value of 0)
    - where command gets its input
-* standard output (stdout)
+* Standard output (stdout, value of 1)
    - results from running a command
-* standard error (stderr)
+* Standard error (stderr, value of 2)
    - diagnostic messages 
 
 ### Demonstrating the 3 streams
 **COMMAND + REDIRECTION OPERATOR + REDIRECTION DESTINATION**<br>
-ls > lsdata.txt
+`ls > lsdata.txt`<br>
 
-The ls command accepts input from the keyboard (stdin), so it knows the redirection destination
-The output of ls, which normally goes to the terminal (stdout), is captured and sent instead of lsdata.txt
+The ls command accepts input from the keyboard (stdin), so it knows the redirection destination<br>
+The output of ls, which normally goes to the terminal (stdout), is captured and sent instead to lsdata.txt<br>
+
+### Handling Standard Output
+- Can be sent to terminal<br>
+- Can be sent to a file<br>
+- Can be sent as an output to another command(piping)<br>
+
+### Redirecting Data Stream
+* Redirecting stdout
+   - Overwriting: >
+   - Appending: >>
+* Sending input stream to a command
+   - Command < input.txt
+* Standard errors normally go to the terminal. Errors can be redirected to a file
+   - Command 2 > errors.txt
+
