@@ -46,7 +46,7 @@ Windows IP: 10.0.17.56<br>
 **4. Write a short summary on how to exploit each vulnerability.**<br>
 **5. Write a short summary on how to fix each vulnerability.**<br>
 
-[10 vulnerabilities]:
+[[10 vulnerabilities]]:
 **1. Unquoted service path - VulnSvc.<br>**
 
 [Resource](https://angelica.gitbook.io/hacktricks/windows-hardening/windows-local-privilege-escalation)<br>
