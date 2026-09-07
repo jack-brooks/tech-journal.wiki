@@ -67,3 +67,30 @@ Redirecting stderr and stdout to same file<br>
 ls -l course/fall > fallcourses.txt 2 > &1<br>
 
 ### Pipelines
+* The pipeline feature allows us to use the output of a command and use that as the input of another command<br>
+* Syntax: Command1 | Command2<br>
+* Ex: ls | cat<br>
+   - Cat will read the files ls displays<br>
+### Helpful Commands
+* grep
+   - searches the text for the lines matching a sepcified pattern or regular expression
+   - Ex: grep "error" logs.txt
+* sort
+   - organizes lines alphabetically, numerically, or according to criteria given in command
+   - Ex: sort students.txt
+* uniq
+   - Searches sorted lines of text, for lines matching a specified pattern or regular expression, be default removing all duplicates.
+   - Ex: sort tickets.txt | uniq
+* wc
+   - Counts lines, words, and bytes, or characters in files or input.
+   - Ex: wc <filename>
+   - Ex: grep -o '\w*o\w*' output.txt | wc
+* cut 
+   - Is a useful command for extracting specific parts of each line of data
+   - Consider data in a table format; cut keeps some columns and ignores others
+   - Ex: cut -d: -f3 example.txt
+   - -d means delimiter is : and the field is 3
+   - Ways to cut: 
+      * Extracting delimited column/fields: `cut -d, -f2 data.csv`
+      * Extracting based on character position: `cut -c1-5 data.txt`
+      * Extracting byte position `cut -b 1-5 file.txt`
