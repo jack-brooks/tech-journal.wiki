@@ -46,7 +46,7 @@ The output of ls, which normally goes to the terminal (stdout), is captured and 
 ### Handling Standard Output
 - Can be sent to terminal<br>
 - Can be sent to a file<br>
-- Can be sent as an output to another command(piping)<br>
+- Can be sent as an input to another command(piping)<br>
 
 ### Redirecting Data Stream
 * Redirecting stdout
@@ -62,6 +62,8 @@ stin = 0<br>
 stdout = 1<br>
 stderr = 2<br>
 
-Redirecting stderr and stdout to same file
+Redirecting stderr and stdout to same file<br>
 **COMMAND + REDIRECT OPERATOR + TARGET FILE + STDERR FILE DESCRIPTOR + REDIRECT OPERATOR + STDOUT FILE DESCRIPTOR**<br>
-ls -l course/fall > fallcourses.txt 2 > &1
+ls -l course/fall > fallcourses.txt 2 > &1<br>
+
+### Pipelines
