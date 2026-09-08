@@ -1,2 +1,2 @@
-- [[SEC335-W2-NOTES]]
+- [[SEC335‐NOTES]]
 - [[Windows Local Privilege Escalation]]
