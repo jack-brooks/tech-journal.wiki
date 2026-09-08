@@ -119,9 +119,11 @@ You should see something like this:<br>
 Get-ItemProperty "HKLM:\SOFTWARE\Policies\Microsoft\Windows\Installer" -Name AlwaysInstallElevated
 Get-ItemProperty "HKCU:\SOFTWARE\Policies\Microsoft\Windows\Installer" -Name AlwaysInstallElevated
 ```
-      - For me the HKCU file was not there so I added it with the following command in an elevated powershell window.<br>
-      - `reg add "HKCU\SOFTWARE\Policies\Microsoft\Windows\Installer" /v AlwaysInstallElevated /t REG_DWORD /d 1 /f`<br>
-      - There was an issue during the vulnerable VM set up because the HKLM and HKCU files were assigned to the administrator, not champuser. This did not matter for HKLM because it is machine-wide, HKCU is not. Since AlwaysInstallelevated require both keys, the exploit is not fully set up until you add the HKCU key.<br>
+
+**BUG:**
+The HKCU file was not there so I added it with the following command in an elevated powershell window.<br>
+`reg add "HKCU\SOFTWARE\Policies\Microsoft\Windows\Installer" /v AlwaysInstallElevated /t REG_DWORD /d 1 /f`<br>
+There was an issue during the vulnerable VM set up because the HKLM and HKCU files were assigned to the administrator, not champuser. This did not matter for HKLM because it is machine-wide, HKCU is not. Since AlwaysInstallelevated require both keys, the exploit is not fully set up until you add the HKCU key.<br>
 
 * They should both be set to 1
 * Run this command to activate elevate.msi:<br>
