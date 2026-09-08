@@ -99,7 +99,7 @@ You should see something like this:<br>
 * First find your Unattend.xml file<br>
 * Search through the `C:\Windows\Panther` directory using `dir` 
    - Eventually you will find `Unattened.xml`<br>
-* Output of `type C:\Windows\Panther\Unattend\Unattended.xml:<br>
+* Output of `type C:\Windows\Panther\Unattend\Unattended.xml:`<br>
 <img width="500" height="441" alt="image" src="https://github.com/user-attachments/assets/34ae4734-aca1-42a3-948b-042d6fa6f8de" /><br>
 * In plaintext you can see Password, AutoLogon, and Administrator
       - Sometimes you will need to decode in Base64
