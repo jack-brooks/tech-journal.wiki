@@ -1,2 +1,2 @@
-- Home: [[Home]]
+- [[Home]]
 - [[SEC335‐NOTES]]
