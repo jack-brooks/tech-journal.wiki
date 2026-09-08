@@ -1,3 +1,4 @@
+- [[Home]]
 # Lecture 1
 ## Identity and Permissions in Linux
 ID - returns uid, group id, primary group, and what groups you belong to.<br>
