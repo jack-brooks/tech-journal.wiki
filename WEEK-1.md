@@ -1,2 +1,2 @@
-- Home: [[tech-journal]]
+- Home: [[Home]]
 - [[SEC335‐NOTES]]
