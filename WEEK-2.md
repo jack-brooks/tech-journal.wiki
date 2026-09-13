@@ -1,2 +1,0 @@
-- [[SEC335‐NOTES]]
-- [[Windows Local Privilege Escalation]]
